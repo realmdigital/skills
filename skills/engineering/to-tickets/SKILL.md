@@ -87,17 +87,9 @@ Do NOT close or modify any parent issue.
 
 <issue-template>
 
-##Type
+## Parent (optional)
 
-HITL / AFK
-
-##User stories
-
- A comma-separated list of user story numbers this slice addresses, or "Infrastructure only" if none apply directly.
-
-## Parent
-
-A reference to the parent issue on the tracker (if the source was an existing issue, otherwise omit this section).
+The parent issue's title followed by its reference on the tracker.
 
 ## What to build
 
